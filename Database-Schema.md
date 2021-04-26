@@ -1,4 +1,4 @@
-![SoundTrack Database Schema ](/images/SoundTrack_Schema.png)
+[[/images/SoundTrack_Schema.png|SoundTrack Database Schema]]
 
 ## `users` 
 | Column Name    | Data Type     | Details                       |
