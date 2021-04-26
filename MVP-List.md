@@ -11,7 +11,11 @@ _SoundTrack_ a SoundCloud clone, is a website that allows users to discover and 
 
 #### Song Page
 
+#### Likes
+
 #### Comments
+
+#### Followers / Following
 
 #### Production README
 
@@ -21,8 +25,6 @@ _SoundTrack_ a SoundCloud clone, is a website that allows users to discover and 
 
 #### Wave Forms
 
-#### Playlists
-
-#### Like 
+#### Album Page
 
 #### Search Bar
