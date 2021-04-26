@@ -14,6 +14,7 @@
 - a `user` **.hasMany** `likes`
 - a `user` **.hasMany** `comments`
 - a `user` **.hasMany** `follows`
+<!-- Maybe a user shouldnt have both songs and albums, just albums? -->
 
 ## `songs` 
 | Column Name | Data Type   | Details                       |
