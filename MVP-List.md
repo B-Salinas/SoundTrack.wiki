@@ -24,3 +24,13 @@ _SoundTrack_ a SoundCloud clone, is a website that allows users to discover and 
 #### Production README
 
 #### Hosting on Heroku and AWS S3
+
+# Bonus
+
+#### Wave Forms
+
+#### Playlists
+
+#### Like 
+
+#### Search Bar
