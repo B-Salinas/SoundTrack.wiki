@@ -7,11 +7,9 @@
 | username       | string(50)    | not null, unique              |
 | hashedPassword | string.binary | not null                      |
 | profilePic     | string(255)   | not null                      |
-| session_token  | string        | not null, unique              | 
 | created_at     | datetime      | not null                      |
 | updated_at     | datetime      | not null                      |
 
-- a `user` **.hasMany** `songs`
 - a `user` **.hasMany** `albums`
 - a `user` **.hasMany** `likes`
 - a `user` **.hasMany** `comments`
@@ -19,30 +17,31 @@
 <!-- Maybe a user shouldnt have both songs and albums, just albums? -->
 
 ## `songs` 
-| Column Name | Data Type   | Details                       |
-|-------------|-------------|-------------------------------|
-| `id`        | integer     | serial, not null, primary key |
-| `title`     | string(150) | not null                      |
-| `user_id`   | integer     | not null, foreignKey          |
-| `album_id`  | integer     | not null, foreignKey          | 
-| created_at  | datetime    | not null                      |
-| updated_at  | datetime    | not null                      |
+| Column Name      | Data Type   | Details                       |
+|------------------|-------------|-------------------------------|
+| `id`             | integer     | serial, not null, primary key |
+| `title`          | string(150) | not null                      |
+| `album_id`       | integer     | not null, foreignKey          | 
+| `cover_art_id`   | varchar     | not null, foreignKey          |
+| created_at       | datetime    | not null                      |
+| updated_at       | datetime    | not null                      |
 
-- a `song` **.belongsTo** a `user`
 - a `song` **.belongsTo** an `album`
 - a `song` **.hasMany** `likes`
 - a `song` **.hasMany** `comments`
-- FOREIGN KEY user_id REFERENCES Users(id)
 - FOREIGN KEY album_id REFERENCES Album(id)
+- FOREIGN KEY cover_art_id REFERENCES Album(cover_art)
+<!-- Not sure if I have to include the cover_art_id -->
 
 ## `albums`
-| Column Name | Data Type   | Details                       |
-|-------------|-------------|-------------------------------|
-| `id`        | integer     | serial, not null, primary key |
-| title       | string(150) | not null                      |
-| `user_id`   | integer     | not null, foreignKey          |
-| created_at  | datetime    | not null                      |
-| updated_at  | datetime    | not null                      | 
+| Column Name   | Data Type   | Details                       |
+|---------------|-------------|-------------------------------|
+| `id`          | integer     | serial, not null, primary key |
+| title         | string(150) | not null                      |
+| `cover_art`   | varchar     | not null,                     |
+| `user_id`     | integer     | not null, foreignKey          |
+| created_at    | datetime    | not null                      |
+| updated_at    | datetime    | not null                      | 
 
 - an `album` **.hasMany** `songs`
 - an `album` **.belongsTo** a `user`
