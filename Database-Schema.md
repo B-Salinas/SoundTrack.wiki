@@ -1,12 +1,13 @@
 [[/images/SoundTrack_Schema.png|SoundTrack Database Schema]]
+<!-- CHANGE DATABASE TO REFLECT CHANGES TO THE TABLES, image_url and audio_url -->
 
 ## `users` 
 | Column Name    | Data Type     | Details                       |
 |----------------|---------------|-------------------------------|
 | `id`           | integer       | serial, not null, primary key |
-| username       | string(50)    | not null, unique              |
-| hashedPassword | string.binary | not null                      |
-| profilePic     | string(255)   | not null                      |
+| `username`       | string(50)    | not null, unique              |
+| `hashedPassword` | string.binary | not null                      |
+| `profilePic`     | string(255)   | not null                      |
 | created_at     | datetime      | not null                      |
 | updated_at     | datetime      | not null                      |
 
@@ -20,9 +21,10 @@
 | Column Name      | Data Type   | Details                       |
 |------------------|-------------|-------------------------------|
 | `id`             | integer     | serial, not null, primary key |
-| `title`          | string(150) | not null                      |
 | `album_id`       | integer     | not null, foreignKey          | 
-| `cover_art_id`   | varchar     | not null, foreignKey          |
+| `song_title`     | string(150) | not null                      |
+| `image_url`      | varchar     | not null, foreignKey          |
+| `audio_url`      | varchar     | not null, foreignKey          |
 | created_at       | datetime    | not null                      |
 | updated_at       | datetime    | not null                      |
 
@@ -30,16 +32,16 @@
 - a `song` **.hasMany** `likes`
 - a `song` **.hasMany** `comments`
 - FOREIGN KEY album_id REFERENCES Album(id)
-- FOREIGN KEY cover_art_id REFERENCES Album(cover_art)
+- FOREIGN KEY image_url REFERENCES Album(image_url)
 <!-- Not sure if I have to include the cover_art_id -->
 
 ## `albums`
 | Column Name   | Data Type   | Details                       |
 |---------------|-------------|-------------------------------|
 | `id`          | integer     | serial, not null, primary key |
-| title         | string(150) | not null                      |
-| `cover_art`   | varchar     | not null,                     |
 | `user_id`     | integer     | not null, foreignKey          |
+| `album_title` | string(150) | not null                      |
+| `image_url`   | string(250) | not null,                     |
 | created_at    | datetime    | not null                      |
 | updated_at    | datetime    | not null                      | 
 
@@ -60,7 +62,7 @@
 - a `like` **.belongsTo** a `user`
 - a `like` **.belongsTo** a `song`
 - FOREIGN KEY user_id REFERENCES Users(id)
-- FOREIGN KEY song REFERENCES Songs(id)
+- FOREIGN KEY song_id REFERENCES Songs(id)
 
 ## `comments`
 | Column Name | Data Type   | Details                       |
