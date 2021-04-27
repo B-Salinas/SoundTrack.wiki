@@ -5,9 +5,6 @@ _SoundTrack_, a [SoundCloud](https://soundcloud.com/) Clone, is a platform that 
 ### [MVP List](https://github.com/B-Salinas/SoundTrack/wiki/MVP-List)
 List of features needed for the minimum viable product, MVP.
 
-### [API Documentation](https://github.com/B-Salinas/SoundTrack/wiki/API-Documentation)
-API Routes that return JSON. Will be used by the frontend routes for accessing the database from the backend.
-
 ### [Database Schema](https://github.com/B-Salinas/SoundTrack/wiki/Database-Schema)
 Schema of the PostgreSQL database.
 
@@ -15,7 +12,7 @@ Schema of the PostgreSQL database.
 Routes that return an HTML page that the user can interact with, rendered by React. 
 
 ### [Backend Routes](https://github.com/B-Salinas/SoundTrack/wiki/Backend-Routes)
-Routes that users cannot interact with. 
+API Routes that return JSON. Will be used by the frontend routes for accessing the database from the backend.
 
 ### [Technologies](https://github.com/B-Salinas/SoundTrack/wiki/Technologies)
 Front and Backend technologies that were used to create this project. 
