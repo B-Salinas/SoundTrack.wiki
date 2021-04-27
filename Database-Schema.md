@@ -24,7 +24,7 @@
 | `album_id`       | integer     | not null, foreignKey          | 
 | `song_title`     | string(150) | not null                      |
 | `image_url`      | varchar     | not null, foreignKey          |
-| `audio_url`      | varchar     | not null, foreignKey          |
+| `audio_url`      | varchar     | not null,                     |
 | created_at       | datetime    | not null                      |
 | updated_at       | datetime    | not null                      |
 
