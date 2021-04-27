@@ -8,11 +8,19 @@
 ### `songs`
 - `GET /api/users/:id/albums/:id/songs` - returns all songs from an album owned by a user
 - `POST /api/users/:id/albums/:id/songs` - adds a song to an album owned by the user
+
 - `GET /api/users/:id/albums/:id/songs:id` - return a song's information
 - `PATCH /api/users/:id/albums/:id/songs:id` - edit a song's information
 - `DELETE /api/users/:id/albums/:id/songs:id` - delete a song
+<!-- When you delete an individual song, it will be reflected in the album as well -->
 
 ### `albums`
+- `GET /api/users/:id/albums/` - returns all albums owned by a user
+
+- `POST /api/users/:id/albums/:id/` - adds an album owned by the user
+- `GET /api/users/:id/albums/:id/` - return an album's information (song list, user who created album)
+- `PATCH /api/users/:id/albums/:id/` - edit an album's information
+- `DELETE /api/users/:id/albums/:id/` - delete an album
 
 ### `session`
 - `POST /api/session` - log in
