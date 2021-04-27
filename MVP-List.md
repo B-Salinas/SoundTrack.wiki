@@ -59,3 +59,7 @@ _SoundTrack_ a SoundCloud clone, is a website that allows users to discover and 
 
 #### Search Bar
 - A search bar imbedded into the navigation bar to search he database  by song title, username, or album name. 
+
+#### Playlists
+
+#### Likes on Comments
