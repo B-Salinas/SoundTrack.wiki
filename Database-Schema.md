@@ -1,7 +1,7 @@
 [[/images/SoundTrack_Schema.png|SoundTrack Database Schema]]
 <!-- CHANGE DATABASE TO REFLECT CHANGES TO THE TABLES, image_url and audio_url -->
 
-## `users` 
+### `users` 
 | Column Name    | Data Type     | Details                       |
 |----------------|---------------|-------------------------------|
 | `id`           | integer       | serial, not null, primary key |
